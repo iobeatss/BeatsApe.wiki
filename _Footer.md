@@ -1,3 +1,3 @@
 ---
 
-✍️ Maintained by the IO Beats x BeatsApe Team
+✍️ Maintained by the iO Beats x BeatsApe Team
