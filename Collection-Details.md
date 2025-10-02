@@ -7,7 +7,7 @@ BeatsApe is a **limited edition NFT collection**.
 ## 📊 Specs
 - Standard: **ERC-721**
 - Supply: TBD
-- Royalties: 10% (70% artist / 30% IO Beats Treasury)
+- Royalties: 10% (70% artist / 30% iO Beats Treasury)
 
 ---
 
