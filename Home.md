@@ -6,12 +6,12 @@ This wiki centralizes all documentation about the **BeatsApe NFT collection**, i
 ---
 
 ## 📑 Sections
-- [Lore & Story](./Lore-and-Story)
-- [Collection Details](./Collection-Details)
-- [Utilities & Benefits](./Utilities)
-- [Integration with IO Beats](./Integration)
-- [Roadmap](./Roadmap)
-- [Community Events](./Community-Events)
+- [📖 Lore & Story](./Lore-&-Story)
+- [🎨 Collection Details](./Collection-Details)
+- [💎 Utilities & Benefits](./Utilities-&-Benefits)
+- [🔗 Integration with IO Beats](./Integration-with-IO-Beats)
+- [🛣️ Roadmap](./Roadmap)
+- [🎉 Community Events](./Community-Events)
 
 
 
