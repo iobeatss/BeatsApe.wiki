@@ -4,7 +4,7 @@
 </p>
 
 
-# 🦍 BeatsApe — NFT Collection Wiki
+# 🦍 BeatsApe — NFT Collection
 
 Welcome to the **BeatsApe Wiki**!  
 This wiki centralizes all documentation about the **BeatsApe NFT collection**, its story, utilities, integration with IO Beats, and community events.
